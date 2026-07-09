@@ -1,6 +1,8 @@
 import React from "react";
 import { Countdown } from "./Countdown";
 import { OrnamentDivider } from "./OrnamentDivider";
+import { Ganesha } from "./Ganesha";
+import { FloralGarland } from "./FloralGarland";
 import { WEDDING, downloadIcs } from "../lib/wedding";
 import { toast } from "sonner";
 
@@ -15,24 +17,27 @@ export const Hero = () => {
   return (
     <section
       data-testid="hero-section"
-      className="relative min-h-screen w-full overflow-hidden paper-grain"
+      className="relative min-h-screen w-full overflow-hidden hero-bg"
     >
-      {/* Saree border top */}
+      {/* Top saree-border stripe */}
       <div className="saree-border absolute top-0 left-0" aria-hidden="true" />
       <div className="saree-border absolute bottom-0 left-0" aria-hidden="true" />
 
-      {/* Peacock/mandala corner accents */}
+      {/* Hanging floral garlands from top corners */}
+      <FloralGarland side="left" />
+      <FloralGarland side="right" />
+
+      {/* Subtle peacock/mandala corner accents */}
       <div
         aria-hidden="true"
-        className="peacock-corner pointer-events-none absolute -top-24 -left-24 w-[380px] h-[380px]"
-      />
-      <div
-        aria-hidden="true"
-        className="peacock-corner pointer-events-none absolute -bottom-32 -right-32 w-[460px] h-[460px] rotate-180"
+        className="peacock-corner pointer-events-none absolute -bottom-32 -right-32 w-[460px] h-[460px] rotate-180 opacity-70"
       />
 
-      <div className="relative z-10 mx-auto max-w-6xl px-6 md:px-10 pt-20 md:pt-28 pb-24 flex flex-col items-center text-center">
-        <p className="font-script text-3xl md:text-4xl text-[#611116]">
+      <div className="relative z-10 mx-auto max-w-6xl px-6 md:px-10 pt-16 md:pt-20 pb-24 flex flex-col items-center text-center">
+        {/* Shri Ganesha invocation */}
+        <Ganesha size={78} data-testid="ganesha-symbol" />
+
+        <p className="mt-8 font-script text-3xl md:text-4xl text-[#611116]">
           Together with their families
         </p>
 
@@ -80,7 +85,7 @@ export const Hero = () => {
         </button>
 
         <p className="mt-6 text-xs uppercase tracking-[0.3em] text-[#5C4B41]/70">
-          A humble invitation to Family & Friends
+          A humble invitation to Family &amp; Friends
         </p>
       </div>
     </section>

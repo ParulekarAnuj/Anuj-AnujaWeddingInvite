@@ -53,7 +53,7 @@ export const OurStory = () => {
                 <p className="mt-1 text-[10px] uppercase tracking-[0.25em] text-[#5C4B41]">Ceremonies</p>
               </div>
               <div className="border-t border-[#C5A059]/60 pt-4">
-                <p className="font-heading text-2xl text-[#611116]">3</p>
+                <p className="font-heading text-2xl text-[#611116]">2</p>
                 <p className="mt-1 text-[10px] uppercase tracking-[0.25em] text-[#5C4B41]">Days</p>
               </div>
               <div className="border-t border-[#C5A059]/60 pt-4">
