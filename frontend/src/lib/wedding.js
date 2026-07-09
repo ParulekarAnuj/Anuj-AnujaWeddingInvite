@@ -14,7 +14,7 @@ export const WEDDING = {
   },
   events: [
     // Day 1 — 14 December 2026
-    { day: "Day 1", name: "Haldi",              time: "10:00 AM",           date: "14 Dec 2026", note: "A morning of turmeric, laughter and blessings from the elders." },
+    { day: "Day 1", name: "Haldi",              time: "5:30 PM",            date: "14 Dec 2026", note: "An evening of turmeric, laughter and blessings from the elders." },
     { day: "Day 1", name: "Sangeet",            time: "7:30 PM",            date: "14 Dec 2026", note: "An evening of dance, dhol, and stories from both families — the perfect close to Day 1." },
     // Day 2 — 15 December 2026
     { day: "Day 2", name: "Vidhi & Muhurtam",   time: "10:07 AM",           date: "15 Dec 2026", note: "The sacred pre-wedding vidhis followed by the auspicious muhurtam at Megh Malhar Hall." },

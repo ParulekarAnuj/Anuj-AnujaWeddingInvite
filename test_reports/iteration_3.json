@@ -1,0 +1,31 @@
+{
+  "summary": "Frontend-only verification of Haldi event time/wording change. Confirmed data change in /app/frontend/src/lib/wedding.js and verified rendered UI on preview URL. All required assertions passed.",
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {
+    "ui_bugs": [],
+    "integration_issues": [],
+    "design_issues": []
+  },
+  "verifications": {
+    "haldi_time": "5:30 PM (visible in event-haldi card)",
+    "haldi_note": "'An evening of turmeric, laughter and blessings from the elders.' (starts with 'An evening of turmeric')",
+    "haldi_negative_checks": "No '10:00 AM' and no 'A morning of turmeric' present in Haldi card",
+    "haldi_day_group": "Haldi appears under 'Day One / 14 December 2026' (position: Day One=4429 < Haldi=5129 < Day Two=10088)",
+    "sangeet": "7:30 PM on 14 Dec (Day 1) — unchanged",
+    "vidhi_muhurtam": "10:07 AM on 15 Dec (Day 2) — unchanged",
+    "mangalashtaka": "11:00 AM on 15 Dec (Day 2) — unchanged",
+    "reception_lunch": "12:00 PM – 3:00 PM on 15 Dec (Day 2) — unchanged",
+    "hero_couple_names": "'Anuj & Anuja' visible",
+    "hero_wedding_date": "'14 & 15 December 2026' visible"
+  },
+  "test_report_links": [],
+  "action_items": [],
+  "critical_code_review_comments": [],
+  "updated_files": [],
+  "success_rate": {"backend": "N/A (not tested per request)", "frontend": "100%"},
+  "seed_data_creation": "None",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Iteration_3 verified the Haldi time/note change (5:30 PM + 'An evening of turmeric...'). All other events remain unchanged. Hero + schedule render as expected on preview URL. Note: The 'hero-couple-names' data-testid does not exist in current markup — verified via visible text instead. If future tests need a stable selector for the hero couple names, main agent should add data-testid='hero-couple-names' and data-testid='wedding-date' to /app/frontend/src/components/Hero.jsx (if used).",
+  "rca of the issue": "N/A — no bug found. Data change applied correctly in wedding.js and rendered correctly by Schedule.jsx."
+}
