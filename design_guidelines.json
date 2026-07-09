@@ -1,0 +1,123 @@
+{
+  "theme": "light",
+  "design_context": "Marketing / Event Landing Page",
+  "emotional_tone": "Regal, Luxurious, Celebratory, Traditional yet Editorial",
+  "typography": {
+    "primary_heading": {
+      "font": "Marcellus, serif",
+      "weights": ["400"],
+      "usage": "Couple names (Anuj & Anuja), major section headers",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');"
+    },
+    "decorative_script": {
+      "font": "'Pinyon Script', cursive",
+      "weights": ["400"],
+      "usage": "Accents like 'You are invited', 'Save the Date'",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap');"
+    },
+    "body": {
+      "font": "Montserrat, sans-serif",
+      "weights": ["300", "400", "500", "600"],
+      "usage": "Dates, locations, form labels, body text",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap');"
+    }
+  },
+  "colors": {
+    "background": "#FFFBF2",
+    "surface": "#FDF8ED",
+    "primary": "#611116",
+    "accent_gold": "#C5A059",
+    "text_primary": "#2C1E16",
+    "text_secondary": "#5C4B41",
+    "border_delicate": "rgba(197, 160, 89, 0.4)",
+    "rules": "Never use pure white (#FFFFFF) or pure black (#000000). Use the warm Ivory for backgrounds and Charcoal/Deep Brown for dark text."
+  },
+  "visual_enhancers": {
+    "borders": "Use 1px solid delicate gold borders (border-[#C5A059]/40) for cards and sections to emulate letterpress/premium cardstock.",
+    "textures": "Background should feel like high-end paper. Apply a subtle noise overlay or SVG pattern (using the mandala images with low opacity) behind the hero.",
+    "shadows": "Minimal to zero shadows. Rely on crisp 1px borders and ample spacing to create separation, resembling a flat physical print.",
+    "corners": "Use rounded-md or rounded-none. No extreme rounded-full except for icons/buttons."
+  },
+  "layouts": {
+    "spacing": "Generous spacing. Use py-24 or py-32 for section padding. The design must breathe.",
+    "hero": "Center-aligned, full height. Huge 'Anuj & Anuja' with elegant script above. Countdown below in a 4-col grid.",
+    "countdown_grid": "grid-cols-2 md:grid-cols-4 gap-4 max-w-2xl mx-auto. Each unit should be a clean box with a top gold border and large numbers.",
+    "schedule": "Vertical timeline. A central gold line with alternating event nodes (Haldi, Mehendi, Sangeet, Wedding, Reception).",
+    "rsvp_form": "Single column on mobile, 2-col for names/email on desktop. Inputs should have transparent backgrounds and only bottom borders (border-b) to look like dotted lines on a traditional RSVP card."
+  },
+  "components": {
+    "countdown_timer": {
+      "description": "Live countdown to Dec 15, 2026 10:07 AM. 4 boxes: Days, Hours, Mins, Secs. Clean typography."
+    },
+    "event_card": {
+      "description": "For timeline: Contains time, event name (e.g., 'Haldi'), and a tiny descriptive text. 1px gold border."
+    },
+    "rsvp_form": {
+      "description": "Fields: Name, Email, Guest Count (Select), Attending (Radio), Message (Textarea). Use Shadcn but override to match the minimal, bottom-border aesthetic.",
+      "shadcn_overrides": "Input: bg-transparent border-0 border-b border-[#C5A059]/40 rounded-none focus-visible:ring-0 focus-visible:border-[#611116]"
+    },
+    "map_embed": {
+      "description": "Google Maps iframe embedded inside a gold-bordered container with elegant padding (p-2 or p-4)."
+    },
+    "calendar_button": {
+      "description": "Primary CTA. bg-[#611116] text-[#FFFBF2] hover:bg-[#4A0D11] transition-colors rounded-sm px-8 py-4 uppercase tracking-widest text-sm"
+    }
+  },
+  "image_urls": {
+    "hero_couple": {
+      "url": "https://images.unsplash.com/photo-1599462616558-2b75fd26a283?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjB0cmFkaXRpb25hbCUyMG1haGFyYXNodHJpYW4lMjBjb3VwbGUlMjB3ZWFyaW5nJTIwZXRobmljJTIwY2xvdGhlc3xlbnwwfHx8fDE3ODMwNzc3NTN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Maharashtrian bride and groom in traditional attire. Use in Hero section or Our Story section.",
+      "category": "hero"
+    },
+    "mandala_texture_1": {
+      "url": "https://images.unsplash.com/photo-1774305097322-f6835d39527b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjB3ZWRkaW5nJTIwZGVjb3IlMjBnb2xkJTIwbWFuZGFsYXxlbnwwfHx8fDE3ODIxMTAxMjJ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Intricate gold mandala geometric pattern. Use as a low-opacity (opacity-5 to opacity-10) background texture in the Hero and RSVP sections.",
+      "category": "texture"
+    },
+    "mandala_texture_2": {
+      "url": "https://images.unsplash.com/photo-1582119702223-45f2ad024e02?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjB3ZWRkaW5nJTIwZGVjb3IlMjBnb2xkJTIwbWFuZGFsYXxlbnwwfHx8fDE3ODIxMTAxMjJ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Brown and gold floral textile. Can be used for footer background or section dividers.",
+      "category": "texture"
+    },
+    "venue_hotel": {
+      "url": "https://images.pexels.com/photos/9119782/pexels-photo-9119782.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Luxury hotel exterior. Use next to the venue details and Google Maps embed.",
+      "category": "venue"
+    },
+    "decor_hands": {
+      "url": "https://images.unsplash.com/photo-1680490964820-7afb13f2e35c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwyfHxtYXJpZ29sZCUyMGZsb3dlcnMlMjBJbmRpYW4lMjB3ZWRkaW5nfGVufDB8fHx8MTc4MzUyNjgwNXww&ixlib=rb-4.1.0&q=85",
+      "description": "Bride's hands with mehendi and flowers. Use in the Mehendi/Haldi event schedule card.",
+      "category": "events"
+    }
+  },
+  "motion": {
+    "scroll": "Smooth scrolling (e.g. Lenis) if possible, but definitely use fade-up on scroll for all major elements (Framer Motion).",
+    "hover": "Buttons and links should have subtle 0.3s ease transitions. Gold borders can slightly increase in opacity on hover."
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Use thin stroke widths (strokeWidth={1.5}) to match the elegant serif typography."
+  },
+  "accessibility": {
+    "contrast": "Ensure deep maroon and charcoal text pass WCAG AAA against the ivory background.",
+    "reduce_motion": "Respect prefers-reduced-motion for all scroll animations."
+  },
+  "instructions_to_main_agent": [
+    "Use JavaScript for all React files (.js / .jsx), not TypeScript.",
+    "Inject the Google Fonts (@import) in the index.css or main CSS file.",
+    "Build the countdown timer logically in JS: Target date is Dec 15, 2026, 10:07 AM.",
+    "For the RSVP form, use actual accessible form elements with custom Tailwind classes overriding Shadcn defaults to match the paper-like design (e.g., bottom borders only).",
+    "Implement 'Add to Calendar' by dynamically generating an .ics file string in JS and triggering a download.",
+    "Do NOT use pure #FFF or #000. Rely on the provided hex codes (#FFFBF2 for bg, #611116 for primary text).",
+    "Add 'data-testid' attributes to all interactive elements (buttons, inputs, form submits, map links)."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Avoid generic 'AI slop' aesthetics. No simplistic full-screen gradients. Keep surfaces flat, matte, and paper-like for this project.",
+    "Use 2-3x more spacing than default. For example, use p-12 or py-24 to let the design breathe.",
+    "Never apply a global 'transition: all' rule.",
+    "Never center-align the `.App` text globally. Align headers purposefully; keep body text left-aligned where appropriate.",
+    "Never use generic AI emojis as placeholders or icons.",
+    "Do not use transparent backgrounds for dropdowns or modals where content overlaps.",
+    "Use 'sonner' for toast notifications."
+  ]
+}
