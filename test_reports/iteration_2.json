@@ -1,0 +1,30 @@
+{
+  "summary": "Frontend-only verification of 3 UI fixes on Anuj & Anuja wedding invite: (1) Ganesha rendered as small circular gold-bordered medallion emblem, (2) Our Story now uses illustrated couple (bride in saree, groom in sherwani) with new peach/rose-tone story-bg gradient, (3) Venue address no longer contains 'Ujalaiwadi'. All acceptance criteria met.",
+  "tested_scope": ["frontend"],
+  "passed": [
+    "ganesha-symbol renders inner circular medallion 92x92px with border-radius 9999px (rounded-full) — matches small logo/emblem spec, NOT a large rectangular brown image",
+    "Ganesha inner text contains '॥ श्री गणेशाय नमः ॥' below the medallion",
+    "Ganesha image loads successfully (naturalWidth=304) from customer-assets URL",
+    "couple-illustration img has src '/generated/couple.jpg' (resolved to preview URL, HTTP 200), alt='Illustration of Indian bride in saree and groom in sherwani' (contains both 'saree' and 'sherwani')",
+    "couple-illustration loaded 740x740 naturally — no unsplash photograph URL present",
+    "our-story-section has 'story-bg' class AND computed background-image is a linear-gradient (rgb(251,243,234) → rgb(246,231,220) → rgb(249,238,226)) — no longer plain ivory white",
+    "venue-section text contains 'Sayaji Hotel Kolhapur', 'Kolhapur - Pune Highway' and '416004' and does NOT contain 'Ujalaiwadi' (case-insensitive)",
+    "Hero sanity: couple-names shows 'Anuj & Anuja'; wedding-date shows 'Monday & Tuesday · 14 & 15 December 2026'",
+    "Countdown ticking confirmed — hero text changed within 1.6s"
+  ],
+  "failed": [],
+  "backend_issues": {"critical": [], "minor": []},
+  "frontend_issues": {"ui_bugs": [], "integration_issues": [], "design_issues": []},
+  "test_report_links": ["/app/test_reports/iteration_2.json"],
+  "action_items": [],
+  "critical_code_review_comments": [
+    "Ganesha.jsx uses an external customer-assets.emergentagent.com URL for the Ganesha PNG — consider mirroring to /public for offline reliability, but not blocking.",
+    "OurStory image alt is descriptive and correctly uses saree/sherwani keywords. Good accessibility."
+  ],
+  "updated_files": [],
+  "success_rate": {"backend": "n/a (not retested)", "frontend": "100%"},
+  "seed_data_creation": "none",
+  "retest_needed": false,
+  "main_agent_can_self_test": true,
+  "context_for_next_testing_agent": "Iteration 1 covered full backend + frontend E2E (100% pass). Iteration 2 verified only the three UI iteration bugs (Ganesha emblem, Our Story illustrated couple + new bg, venue address minus Ujalaiwadi). All confirmed fixed. Backend not re-tested per main-agent instruction."
+}

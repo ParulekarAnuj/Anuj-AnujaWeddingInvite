@@ -7,7 +7,7 @@ export const WEDDING = {
   venue: {
     name: "Megh Malhar, Sayaji Hotel",
     city: "Kolhapur",
-    address: "Sayaji Hotel Kolhapur, R S No 187/A/1, Kolhapur - Pune Highway, Ujalaiwadi, Kolhapur, Maharashtra 416004",
+    address: "Sayaji Hotel Kolhapur, R S No 187/A/1, Kolhapur - Pune Highway, Kolhapur, Maharashtra 416004",
     mapsQuery: "Sayaji+Hotel+Kolhapur+Megh+Malhar",
     mapsLink: "https://www.google.com/maps/search/?api=1&query=Sayaji+Hotel+Kolhapur+Megh+Malhar",
     embed: "https://www.google.com/maps?q=Sayaji%20Hotel%20Kolhapur%20Megh%20Malhar&t=&z=15&ie=UTF8&iwloc=&output=embed"
