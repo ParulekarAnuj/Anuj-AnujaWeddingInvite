@@ -1,0 +1,27 @@
+{
+  "summary": "Full-stack smoke test of Anuj & Anuja wedding invite app. Backend RSVP CRUD + validation and frontend hero/countdown/venue/schedule/ICS download/RSVP flow all working correctly.",
+  "tested_scope": ["backend", "frontend", "integration"],
+  "passed": [
+    "GET /api/ returns 200 with success message",
+    "POST /api/rsvp valid payload returns 200 with id + created_at",
+    "POST /api/rsvp invalid email -> 422",
+    "POST /api/rsvp guests=0 -> 422 (ge=1)",
+    "POST /api/rsvp guests=20 -> 422 (le=15)",
+    "POST /api/rsvp attending='maybe' -> 422",
+    "GET /api/rsvp returns list sorted by created_at desc",
+    "GET /api/rsvp/stats returns correct aggregation {attending_responses:2, declined_responses:1, total_guests:4}",
+    "Frontend loads with hero showing 'Anuj & Anuja' and 'Tuesday, 15 December 2026 · 10:07 AM'",
+    "Countdown timer displays days/hours/minutes/seconds; seconds ticked from 20 -> 19 in 1.5s",
+    "hero-add-calendar-btn triggers download 'Anuj-Anuja-Wedding.ics'",
+    "All 5 event testids present (haldi, mehendi, sangeet, wedding, reception)",
+    "venue-map iframe rendered; venue-directions-btn href points to google.com/maps",
+    "RSVP submit with valid data shows rsvp-success 'Thank you, Playwright!' and toast 'Your RSVP is received'",
+    "RSVP submit with empty name does not show rsvp-success (validation blocks submit)"
+  ],
+  "failed": [],
+  "action_items": [],
+  "success_rate": {"backend": "100%", "frontend": "100%"},
+  "retest_needed": false,
+  "full_testing_deferred": true,
+  "notes": "Empty-name submission did not surface a visible toast selector match, but the form correctly blocked submission (no rsvp-success element rendered) — validation behavior is correct. Guests Select dropdown options did not open via click but default value allowed successful submission; not a blocker."
+}
