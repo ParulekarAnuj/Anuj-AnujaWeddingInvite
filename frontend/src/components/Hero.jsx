@@ -17,24 +17,18 @@ export const Hero = () => {
       data-testid="hero-section"
       className="relative min-h-screen w-full overflow-hidden paper-grain"
     >
-      {/* Mandala corner accents */}
+      {/* Saree border top */}
+      <div className="saree-border absolute top-0 left-0" aria-hidden="true" />
+      <div className="saree-border absolute bottom-0 left-0" aria-hidden="true" />
+
+      {/* Peacock/mandala corner accents */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-32 -left-32 w-[420px] h-[420px] rounded-full opacity-[0.09]"
-        style={{
-          backgroundImage:
-            "url(https://images.unsplash.com/photo-1774305097322-f6835d39527b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjB3ZWRkaW5nJTIwZGVjb3IlMjBnb2xkJTIwbWFuZGFsYXxlbnwwfHx8fDE3ODIxMTAxMjJ8MA&ixlib=rb-4.1.0&q=85)",
-          backgroundSize: "cover"
-        }}
+        className="peacock-corner pointer-events-none absolute -top-24 -left-24 w-[380px] h-[380px]"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-40 -right-40 w-[520px] h-[520px] rounded-full opacity-[0.08]"
-        style={{
-          backgroundImage:
-            "url(https://images.unsplash.com/photo-1774305097322-f6835d39527b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjB3ZWRkaW5nJTIwZGVjb3IlMjBnb2xkJTIwbWFuZGFsYXxlbnwwfHx8fDE3ODIxMTAxMjJ8MA&ixlib=rb-4.1.0&q=85)",
-          backgroundSize: "cover"
-        }}
+        className="peacock-corner pointer-events-none absolute -bottom-32 -right-32 w-[460px] h-[460px] rotate-180"
       />
 
       <div className="relative z-10 mx-auto max-w-6xl px-6 md:px-10 pt-20 md:pt-28 pb-24 flex flex-col items-center text-center">
@@ -65,7 +59,7 @@ export const Hero = () => {
           data-testid="wedding-date"
           className="mt-6 font-heading text-2xl md:text-3xl text-[#611116]"
         >
-          Tuesday, 15 December 2026 &nbsp;·&nbsp; 10:07 AM
+          Monday &amp; Tuesday &nbsp;·&nbsp; 14 &amp; 15 December 2026
         </p>
 
         <p className="mt-2 text-sm md:text-base text-[#5C4B41]">

@@ -57,8 +57,13 @@ export const RSVP = () => {
   return (
     <section
       data-testid="rsvp-section"
-      className="relative w-full bg-[#FDF8ED] py-24 md:py-32"
+      className="relative w-full bg-[#FDF8ED] py-24 md:py-32 overflow-hidden"
     >
+      <div className="saree-border absolute top-0 left-0" aria-hidden="true" />
+      <div
+        aria-hidden="true"
+        className="peacock-corner pointer-events-none absolute -bottom-24 -left-24 w-[360px] h-[360px] opacity-60"
+      />
       <div className="mx-auto max-w-3xl px-6 md:px-10">
         <div className="text-center">
           <p className="font-script text-3xl text-[#611116]">Your presence, our joy</p>

@@ -8,8 +8,12 @@ export const OurStory = () => {
   return (
     <section
       data-testid="our-story-section"
-      className="relative w-full bg-[#FFFBF2] py-24 md:py-32"
+      className="relative w-full bg-[#FFFBF2] py-24 md:py-32 overflow-hidden"
     >
+      <div
+        aria-hidden="true"
+        className="peacock-corner pointer-events-none absolute -top-16 -right-24 w-[320px] h-[320px] opacity-70"
+      />
       <div className="mx-auto max-w-6xl px-6 md:px-10">
         <div className="text-center">
           <p className="font-script text-3xl text-[#611116]">Our Story</p>

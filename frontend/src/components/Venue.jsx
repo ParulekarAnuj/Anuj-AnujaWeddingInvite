@@ -4,7 +4,7 @@ import { OrnamentDivider } from "./OrnamentDivider";
 import { MapPin, ExternalLink } from "lucide-react";
 
 const HOTEL_IMG =
-  "https://images.pexels.com/photos/9119782/pexels-photo-9119782.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940";
+  "https://cf.bstatic.com/xdata/images/hotel/max1024x768/49644001.jpg?k=36ca33932725593d716f05a6a437c755eb3fd2faec9a88043a788709c5590e32&o=";
 
 export const Venue = () => {
   return (

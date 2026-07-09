@@ -13,18 +13,20 @@ export const WEDDING = {
     embed: "https://www.google.com/maps?q=Sayaji%20Hotel%20Kolhapur%20Megh%20Malhar&t=&z=15&ie=UTF8&iwloc=&output=embed"
   },
   events: [
-    { name: "Haldi",     time: "10:00 AM", date: "13 Dec 2026", note: "A morning of turmeric, laughter and blessings." },
-    { name: "Mehendi",   time: "4:00 PM",  date: "13 Dec 2026", note: "Intricate henna, music and the sweetness of anticipation." },
-    { name: "Sangeet",   time: "7:30 PM",  date: "14 Dec 2026", note: "An evening of dance, song and family stories." },
-    { name: "Wedding",   time: "10:07 AM", date: "15 Dec 2026", note: "The sacred vows at Megh Malhar Hall, Sayaji Hotel." },
-    { name: "Reception", time: "7:00 PM",  date: "15 Dec 2026", note: "A celebration under Kolhapur skies." }
+    // Day 1 — 14 December 2026
+    { day: "Day 1", name: "Haldi",              time: "10:00 AM",           date: "14 Dec 2026", note: "A morning of turmeric, laughter and blessings from the elders." },
+    { day: "Day 1", name: "Sangeet",            time: "7:30 PM",            date: "14 Dec 2026", note: "An evening of dance, dhol, and stories from both families — the perfect close to Day 1." },
+    // Day 2 — 15 December 2026
+    { day: "Day 2", name: "Vidhi & Muhurtam",   time: "10:07 AM",           date: "15 Dec 2026", note: "The sacred pre-wedding vidhis followed by the auspicious muhurtam at Megh Malhar Hall." },
+    { day: "Day 2", name: "Mangalashtaka",      time: "11:00 AM",           date: "15 Dec 2026", note: "The traditional Maharashtrian wedding vows — the moment Anuj & Anuja become one." },
+    { day: "Day 2", name: "Reception & Lunch",  time: "12:00 PM – 3:00 PM", date: "15 Dec 2026", note: "A grand Kolhapuri feast and blessings from family and friends." }
   ]
 };
 
 // Generate ICS file content
 export function buildIcsFile() {
   const start = WEDDING.date;
-  const end = new Date(start.getTime() + 3 * 60 * 60 * 1000); // 3-hour event
+  const end = new Date(start.getFullYear(), start.getMonth(), start.getDate(), 15, 0, 0); // Muhurtam → Reception end at 3:00 PM
 
   const fmt = (d) =>
     d
@@ -46,7 +48,7 @@ export function buildIcsFile() {
     `DTSTAMP:${now}`,
     `DTSTART:${fmt(start)}`,
     `DTEND:${fmt(end)}`,
-    "SUMMARY:Wedding of Anuj & Anuja",
+    "SUMMARY:Wedding of Anuj & Anuja — Muhurtam, Mangalashtaka & Reception",
     `LOCATION:${WEDDING.venue.name}, ${WEDDING.venue.city}`,
     "DESCRIPTION:With families' blessings, Anuj & Anuja invite you to celebrate their wedding.",
     "END:VEVENT",
