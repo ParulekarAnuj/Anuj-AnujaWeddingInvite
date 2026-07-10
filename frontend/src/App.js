@@ -6,7 +6,6 @@ import { Hero } from "./components/Hero";
 import { OurStory } from "./components/OurStory";
 import { Schedule } from "./components/Schedule";
 import { Venue } from "./components/Venue";
-import { RSVP } from "./components/RSVP";
 import { Footer } from "./components/Footer";
 
 const Home = () => {
@@ -16,7 +15,6 @@ const Home = () => {
       <OurStory />
       <Schedule />
       <Venue />
-      <RSVP />
       <Footer />
     </div>
   );
