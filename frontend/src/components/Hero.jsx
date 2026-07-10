@@ -35,7 +35,7 @@ export const Hero = () => {
 
       <div className="relative z-10 mx-auto max-w-6xl px-6 md:px-10 pt-16 md:pt-20 pb-24 flex flex-col items-center text-center">
         {/* Shri Ganesha invocation - logo/emblem */}
-        <Ganesha size={92} />
+        <Ganesha size={130} />
 
         <p className="mt-8 font-script text-3xl md:text-4xl text-[#611116]">
           Together with their families
